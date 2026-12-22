@@ -1,0 +1,9 @@
+glcontext==3.2.0
+glfw==2.11.1
+llvmlite==0.50.0
+moderngl==5.13.0
+numba==0.68.1
+numpy==2.5.5
+nvidia-ml-py==13.620.70
+pillow==13.0.0
+psutil==7.2.2

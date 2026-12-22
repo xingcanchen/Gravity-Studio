@@ -1,0 +1,3 @@
+NVIDIA GeForce RTX 4090/PCIe/SSE2
+pause / step / slider / camera / wave / field / 7 scenes passed
+CSV PNG MP4 passed

@@ -1,0 +1,6 @@
+NVIDIA GeForce RTX 4090/PCIe/SSE2
+10000 31046 steps/s
+50000 32106 steps/s
+100000 31458 steps/s
+300000 26262 steps/s
+514 direct 10 steps seconds 0.2848459000015282 max abs position 9.650263743665732e-07

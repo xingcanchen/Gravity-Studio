@@ -1,0 +1,19 @@
+# 虚拟环境和缓存（Rebuild.cmd 会重建）
+.venv/
+__pycache__/
+
+# 演示片的中间分段（demo.py 会重建）
+segments/
+concat.txt
+
+# 运行时导出的截图、数据和录像；只保留演示片和封面
+output/*
+!output/Gravity_Studio.mp4
+!output/cover.png
+
+# 开发时的临时截图和日志
+one.png
+screen.png
+look.jpg
+install.log
+demo.log

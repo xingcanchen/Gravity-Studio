@@ -1,0 +1,4 @@
+NVIDIA GeForce RTX 4090/PCIe/SSE2
+12 x 1500 steps at 300k, dedicated MiB [89.12, 90.87, 90.88, 90.88, 90.88, 90.88, 90.87, 90.87, 90.87, 90.87, 90.87, 90.87]
+GPU NaN injected and caught
+grid bounds caught

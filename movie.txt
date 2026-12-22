@@ -1,0 +1,3 @@
+h264 1920 1080 30/1 1800 60.000000
+1800 frames decoded, identical pairs 0 max adjacent mean change 18.716319444444444
+largest cuts at [420, 630, 870, 1080, 1230, 1620, 1621]
